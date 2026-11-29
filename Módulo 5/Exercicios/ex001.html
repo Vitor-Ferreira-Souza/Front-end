@@ -5,15 +5,104 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Estudos de Iframe</title>
     <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(255, 255, 255);
+            margin: 0;
+            padding: 0;
+        }
+        section {
+            width: 90%;
+            margin: 0px auto;
+            background-color: rgb(187, 221, 210);
+            padding: 15px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        h2 {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            margin: 20px 0 20px 20px;
+            color: blueviolet;
+        }
+        p {
+            font-size: 1rem;
+            line-height: 1.5rem;
+            width: 90%;
+            margin: 0 auto 20px auto;
+            text-align: justify;
+        }
         iframe {
-            width: 800px;
-            height: 500px;
+            width: 90%;
+            height: 600px;
+            margin: auto;
+            padding: 40px 0; 
+            display: block; 
+        }
+        #i02 {
+            width: 80%;
+            height: 430px;
+            margin: 0 auto;
+            padding: 40px; 
+            display: block;
+        }
+        #i03 {
+            width: 80%;
+            height: 430px;
+            margin: 0 auto;
+            padding: 40px; 
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: blueviolet;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .erro {
+            color: red;
+            font-weight: bold;
+            text-align: center;
         }
     </style>
 </head>
 <body>
-    <h1>Testando Iframes</h1> 
-    <p>Com o site do <iframe src="https://vitor-ferreira-souza.github.io/Lumiskin/" frameborder="0" scolling="no"> <a href="https://vitor-ferreira-souza.github.io/Lumiskin/" target="_blank">Site Lumiskin</a> </iframe>
-         você comprar ótimos produtos</p>
+    <section>
+        <h1>Testando Iframes</h1>
+        <article id="lumiskin">
+            <h2>Lumiskin</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita unde veritatis quae doloremque beatae odit eaque voluptas et assumenda cupiditate veniam dolorem quidem velit, nesciunt nostrum aliquid laboriosam. Animi, temporibus. Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic aliquid deleniti laborum voluptate, tempore molestias autem. Delectus ipsam nulla laboriosam molestias facilis, sint provident doloribus veritatis debitis quos labore maxime! Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti placeat optio qui aspernatur. Architecto cupiditate iste eius dicta consequatur officiis quod omnis, nisi nobis atque, illo, eum nam earum commodi. Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloremque, perferendis? Reiciendis assumenda alias deleniti! Numquam odio in delectus nobis quam laudantium repellat ipsam iste, accusantium necessitatibus quod omnis maxime quae.</p>
+            <iframe src="https://vitor-ferreira-souza.github.io/Lumiskin/" frameborder="0"> <a href="https://vitor-ferreira-souza.github.io/Lumiskin/">Site da Lumiskin</a> </iframe>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam rem, numquam minima unde eveniet mollitia repudiandae, facere eum, maxime sapiente deleniti voluptatem necessitatibus commodi cupiditate quod labore officiis quisquam hic? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eligendi animi laudantium quasi. Veritatis, dolor, nobis atque optio a totam earum provident dicta, accusamus tempora nam soluta explicabo voluptatem sint maxime? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nisi eius distinctio similique laborum sit, neque, nostrum repudiandae temporibus adipisci saepe ex? Eos, voluptatum sed ex dicta odio molestias quisquam. Distinctio?</p>
+        </article>
+        <article>
+            <h2>Iframe de conteúdo local</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse quisquam dolorum architecto ipsa animi veritatis temporibus eligendi veniam sint hic odio sit quas, deserunt aliquam quo nobis molestias culpa tempore? Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestiae officiis distinctio adipisci non laborum aperiam aut, reiciendis officia laboriosam, molestias doloribus ducimus autem sequi vero nam! Temporibus molestias doloribus laudantium. Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deleniti dicta, earum magnam nesciunt voluptatem, numquam impedit ducimus sint, adipisci dolorum modi quidem debitis ratione? Exercitationem a possimus cumque ratione?</p>
+            <iframe src="../../Módulo 1/Exercicios/EX 010/Nova pasta/index.html" frameborder="0" id="i02"><p class="erro">Infelizmente seu navegador não é compatível com Iframes</p></iframe>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga quae, a temporibus reiciendis totam, quo magnam obcaecati quaerat sint doloribus iure maxime illum iusto dolorum voluptas tempora voluptatem eum voluptates?</p>
+        </article>
+        <article>
+            <h2>Iframe interativo</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Accusantium quidem sapiente ea at! Praesentium hic reiciendis ullam magnam dignissimos, quibusdam repellat, tempora incidunt vero alias laborum animi labore culpa ex.</p>
+            <p>Escolha uma das opções</p>
+            <ul>
+                <li><a href="../../Módulo 3/Exercicios/Ex 005/tabela01.html" target="i03">Primeira página</a></li>
+                <li><a href="../../Módulo 3/Exercicios/Ex 005/tabela02.html" target="i03">Segunda página</a></li>
+                <li><a href="../../Módulo 3/Exercicios/Ex 005/tabela03.html" target="i03">Terceira página</a></li>
+            </ul>
+            <iframe srcdoc="<h1>Clique em um dos links acima</h1><p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium error, animi eos temporibus fugit molestias voluptatum? Hic accusamus ipsa dolor fugit iste maiores, ea eius illum impedit pariatur error modi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit ratione fugit reprehenderit sapiente! Porro, nihil nostrum. Molestiae, eum illum nesciunt eaque nisi eligendi mollitia ex, tempore dignissimos similique animi harum.</p>" target="i03" frameborder="0" id="i03" name="i03">Infelizmente seu navegador não suporta a tecnologia de Iframes</iframe>
+
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium error, animi eos temporibus fugit molestias voluptatum? Hic accusamus ipsa dolor fugit iste maiores, ea eius illum impedit pariatur error modi. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit ratione fugit reprehenderit sapiente! Porro, nihil nostrum. Molestiae, eum illum nesciunt eaque nisi eligendi mollitia ex, tempore dignissimos similique animi harum.</p>
+        </article>
+    </section>
 </body>
 </html>
